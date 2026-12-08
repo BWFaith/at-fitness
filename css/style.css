@@ -1738,7 +1738,7 @@ footer,
 }
 .sec:not(.dk) .ck li {
   border-color: rgba(11, 16, 51, 0.12);
-  color: #fafafa;
+  color: #ffa9a9;
 }
 .sec:not(.dk) .ck li:before {
   border-color: var(--red);
